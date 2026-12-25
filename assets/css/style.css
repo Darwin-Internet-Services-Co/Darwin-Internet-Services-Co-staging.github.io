@@ -240,7 +240,7 @@ a:hover { color: var(--accent-dark); }
 
 .hero-grid { display: grid; gap: 3rem; align-items: center; }
 
-.hero { min-height: min(40rem, 88vh); background: radial-gradient(circle at 78% 50%, #3d1522, var(--bg-dark) 34rem); }
+.hero { min-height: min(40rem, 88vh); background: radial-gradient(circle at 78% 42%, #13294f, var(--bg-dark) 34rem); }
 .hero-logo { width: 100%; max-width: 14rem; margin-top: 1.5rem; }
 /* The image has room around the logo for its glow; pull that outside the layout */
 .hero-logo img { display: block; width: 142.86%; max-width: none; height: auto; margin: -21.43%; }

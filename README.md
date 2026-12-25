@@ -48,7 +48,8 @@ Then open <http://localhost:4000>.
 
 ## Brand
 
-The logo is a sun rising behind a server rack, with a tree of life growing up the front.
+The logo is a blue-white star rising behind a glass server rack, with a glowing tree of life on
+the front. The dark wiring behind the glass follows Charles Darwin's 1837 tree sketch.
 Use `brand/logo-glass.png` on screens and the `flat` files for one-color work, print and
 engraving. The page header and browser tab use a simpler drawing made for small sizes.
 
@@ -56,7 +57,8 @@ engraving. The page header and browser tab use a simpler drawing made for small 
 | --- | ----- |
 | Backgrounds and text | `#0b0c10`, `#ffffff`, `#f4f4f7`, `#555b68` |
 | Links | `#a3176e`, hover `#6f1391`. In dark mode `#ff9b63`, hover `#ffc566` |
-| Sunset, top to bottom | `#ffba3a` `#ff7a22` `#ff483a` `#e82268` `#aa1896` `#681ab0` |
+| Star | `#ffffff` `#d3efff` `#6cbcff` `#1f7bf2` |
+| Rack, top to bottom | `#ffba3a` `#ff7a22` `#ff483a` `#e82268` `#aa1896` `#681ab0` |
 
 Lettering is [Inter](https://rsms.me/inter/), regular and semibold.
 
