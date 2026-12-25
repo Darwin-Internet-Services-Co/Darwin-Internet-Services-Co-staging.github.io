@@ -99,6 +99,9 @@ a:hover { color: var(--accent-dark); }
 .page-head { padding-block: 4rem 2.5rem; }
 .page-head + .section { padding-top: 0; }
 .measure { max-width: 40rem; }
+.audiences h3 { margin: 1.75rem 0 0.35rem; font-size: 1.2rem; font-weight: 600; }
+.audiences h3:first-child { margin-top: 0; }
+.audiences p { margin: 0; }
 .lead { max-width: 38rem; font-size: 1.2rem; color: var(--ink-soft); }
 
 .split { display: grid; gap: 1rem 3rem; }
