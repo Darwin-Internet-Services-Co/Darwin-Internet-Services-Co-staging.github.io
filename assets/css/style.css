@@ -188,6 +188,9 @@ a:hover { color: var(--accent-dark); }
 @media (max-width: 35rem) {
   .site-header nav { margin-left: 0; }
   .theme-toggle { margin-left: auto; }
+  .site-header .wrap { column-gap: 0.5rem; }
+  .site-header ul { gap: 0 1rem; }
+  .site-header li a { font-size: 0.95rem; }
 }
 
 .site-footer {
@@ -321,3 +324,7 @@ button.button:disabled { opacity: 0.6; cursor: default; }
   font-weight: 600;
   text-align: center;
 }
+
+.principles { display: grid; gap: 2rem 3rem; margin-top: 2.5rem; }
+.principles p { margin: 0; }
+@media (min-width: 48rem) { .principles { grid-template-columns: repeat(3, 1fr); } }
