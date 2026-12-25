@@ -1,4 +1,4 @@
-# Darwin Internet Services website
+# Darwin Internet Services, Co. website
 
 | Repository | Site | Published when |
 | ---------- | ---- | -------------- |
