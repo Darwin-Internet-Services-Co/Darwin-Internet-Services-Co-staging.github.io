@@ -54,7 +54,7 @@ engraving. The browser tab icon is a simpler version with fewer bars.
 | Use | Color |
 | --- | ----- |
 | Backgrounds and text | `#0b0c10`, `#ffffff`, `#f4f4f7`, `#555b68` |
-| Links | `#a3176e`, hover `#6f1391` |
+| Links | `#a3176e`, hover `#6f1391`. In dark mode `#ff9b63`, hover `#ffc566` |
 | Sunset, top to bottom | `#ffba3a` `#ff7a22` `#ff483a` `#e82268` `#aa1896` `#681ab0` |
 
 Lettering is [Inter](https://rsms.me/inter/), regular and semibold.
