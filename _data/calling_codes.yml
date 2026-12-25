@@ -1,11 +1,17 @@
 # International calling codes for the contact form.
+#
+# Left out, as of December 2026:
+# - US state sponsors of terrorism and US embargoes: CU, IR, KP
+# - FATF call for action: IR, KP, MM
+# - FATF increased monitoring: AO, BA, BO, CM, HT, IQ, KE, KW, LA, LB, NP, PG,
+#   SS, SY, VE, VG, VN, YE
+# The FATF lists change in February, June and October. Check them then.
 - { iso: "AF", name: "Afghanistan", code: "93" }
 - { iso: "AX", name: "Åland Islands", code: "358" }
 - { iso: "AL", name: "Albania", code: "355" }
 - { iso: "DZ", name: "Algeria", code: "213" }
 - { iso: "AS", name: "American Samoa", code: "1" }
 - { iso: "AD", name: "Andorra", code: "376" }
-- { iso: "AO", name: "Angola", code: "244" }
 - { iso: "AI", name: "Anguilla", code: "1" }
 - { iso: "AG", name: "Antigua & Barbuda", code: "1" }
 - { iso: "AR", name: "Argentina", code: "54" }
@@ -25,18 +31,14 @@
 - { iso: "BJ", name: "Benin", code: "229" }
 - { iso: "BM", name: "Bermuda", code: "1" }
 - { iso: "BT", name: "Bhutan", code: "975" }
-- { iso: "BO", name: "Bolivia", code: "591" }
-- { iso: "BA", name: "Bosnia & Herzegovina", code: "387" }
 - { iso: "BW", name: "Botswana", code: "267" }
 - { iso: "BR", name: "Brazil", code: "55" }
 - { iso: "IO", name: "British Indian Ocean Territory", code: "246" }
-- { iso: "VG", name: "British Virgin Islands", code: "1" }
 - { iso: "BN", name: "Brunei", code: "673" }
 - { iso: "BG", name: "Bulgaria", code: "359" }
 - { iso: "BF", name: "Burkina Faso", code: "226" }
 - { iso: "BI", name: "Burundi", code: "257" }
 - { iso: "KH", name: "Cambodia", code: "855" }
-- { iso: "CM", name: "Cameroon", code: "237" }
 - { iso: "CA", name: "Canada", code: "1" }
 - { iso: "CV", name: "Cape Verde", code: "238" }
 - { iso: "BQ", name: "Caribbean Netherlands", code: "599" }
@@ -55,7 +57,6 @@
 - { iso: "CR", name: "Costa Rica", code: "506" }
 - { iso: "CI", name: "Côte d’Ivoire", code: "225" }
 - { iso: "HR", name: "Croatia", code: "385" }
-- { iso: "CU", name: "Cuba", code: "53" }
 - { iso: "CW", name: "Curaçao", code: "599" }
 - { iso: "CY", name: "Cyprus", code: "357" }
 - { iso: "CZ", name: "Czechia", code: "420" }
@@ -94,15 +95,12 @@
 - { iso: "GN", name: "Guinea", code: "224" }
 - { iso: "GW", name: "Guinea-Bissau", code: "245" }
 - { iso: "GY", name: "Guyana", code: "592" }
-- { iso: "HT", name: "Haiti", code: "509" }
 - { iso: "HN", name: "Honduras", code: "504" }
 - { iso: "HK", name: "Hong Kong SAR China", code: "852" }
 - { iso: "HU", name: "Hungary", code: "36" }
 - { iso: "IS", name: "Iceland", code: "354" }
 - { iso: "IN", name: "India", code: "91" }
 - { iso: "ID", name: "Indonesia", code: "62" }
-- { iso: "IR", name: "Iran", code: "98" }
-- { iso: "IQ", name: "Iraq", code: "964" }
 - { iso: "IE", name: "Ireland", code: "353" }
 - { iso: "IM", name: "Isle of Man", code: "44" }
 - { iso: "IL", name: "Israel", code: "972" }
@@ -112,14 +110,10 @@
 - { iso: "JE", name: "Jersey", code: "44" }
 - { iso: "JO", name: "Jordan", code: "962" }
 - { iso: "KZ", name: "Kazakhstan", code: "7" }
-- { iso: "KE", name: "Kenya", code: "254" }
 - { iso: "KI", name: "Kiribati", code: "686" }
 - { iso: "XK", name: "Kosovo", code: "383" }
-- { iso: "KW", name: "Kuwait", code: "965" }
 - { iso: "KG", name: "Kyrgyzstan", code: "996" }
-- { iso: "LA", name: "Laos", code: "856" }
 - { iso: "LV", name: "Latvia", code: "371" }
-- { iso: "LB", name: "Lebanon", code: "961" }
 - { iso: "LS", name: "Lesotho", code: "266" }
 - { iso: "LR", name: "Liberia", code: "231" }
 - { iso: "LY", name: "Libya", code: "218" }
@@ -147,10 +141,8 @@
 - { iso: "MS", name: "Montserrat", code: "1" }
 - { iso: "MA", name: "Morocco", code: "212" }
 - { iso: "MZ", name: "Mozambique", code: "258" }
-- { iso: "MM", name: "Myanmar (Burma)", code: "95" }
 - { iso: "NA", name: "Namibia", code: "264" }
 - { iso: "NR", name: "Nauru", code: "674" }
-- { iso: "NP", name: "Nepal", code: "977" }
 - { iso: "NL", name: "Netherlands", code: "31" }
 - { iso: "NC", name: "New Caledonia", code: "687" }
 - { iso: "NZ", name: "New Zealand", code: "64" }
@@ -159,7 +151,6 @@
 - { iso: "NG", name: "Nigeria", code: "234" }
 - { iso: "NU", name: "Niue", code: "683" }
 - { iso: "NF", name: "Norfolk Island", code: "672" }
-- { iso: "KP", name: "North Korea", code: "850" }
 - { iso: "MK", name: "North Macedonia", code: "389" }
 - { iso: "MP", name: "Northern Mariana Islands", code: "1" }
 - { iso: "NO", name: "Norway", code: "47" }
@@ -168,7 +159,6 @@
 - { iso: "PW", name: "Palau", code: "680" }
 - { iso: "PS", name: "Palestinian Territories", code: "970" }
 - { iso: "PA", name: "Panama", code: "507" }
-- { iso: "PG", name: "Papua New Guinea", code: "675" }
 - { iso: "PY", name: "Paraguay", code: "595" }
 - { iso: "PE", name: "Peru", code: "51" }
 - { iso: "PH", name: "Philippines", code: "63" }
@@ -196,7 +186,6 @@
 - { iso: "SO", name: "Somalia", code: "252" }
 - { iso: "ZA", name: "South Africa", code: "27" }
 - { iso: "KR", name: "South Korea", code: "82" }
-- { iso: "SS", name: "South Sudan", code: "211" }
 - { iso: "ES", name: "Spain", code: "34" }
 - { iso: "LK", name: "Sri Lanka", code: "94" }
 - { iso: "BL", name: "St. Barthélemy", code: "590" }
@@ -211,7 +200,6 @@
 - { iso: "SJ", name: "Svalbard & Jan Mayen", code: "47" }
 - { iso: "SE", name: "Sweden", code: "46" }
 - { iso: "CH", name: "Switzerland", code: "41" }
-- { iso: "SY", name: "Syria", code: "963" }
 - { iso: "TW", name: "Taiwan", code: "886" }
 - { iso: "TJ", name: "Tajikistan", code: "992" }
 - { iso: "TZ", name: "Tanzania", code: "255" }
@@ -237,10 +225,7 @@
 - { iso: "UZ", name: "Uzbekistan", code: "998" }
 - { iso: "VU", name: "Vanuatu", code: "678" }
 - { iso: "VA", name: "Vatican City", code: "39" }
-- { iso: "VE", name: "Venezuela", code: "58" }
-- { iso: "VN", name: "Vietnam", code: "84" }
 - { iso: "WF", name: "Wallis & Futuna", code: "681" }
 - { iso: "EH", name: "Western Sahara", code: "212" }
-- { iso: "YE", name: "Yemen", code: "967" }
 - { iso: "ZM", name: "Zambia", code: "260" }
 - { iso: "ZW", name: "Zimbabwe", code: "263" }
