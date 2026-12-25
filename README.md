@@ -50,7 +50,7 @@ Then open <http://localhost:4000>.
 
 The logo is a sun rising behind a server rack, with a tree of life growing up the front.
 Use `brand/logo-glass.png` on screens and the `flat` files for one-color work, print and
-engraving. `brand/app-icon.png` and the browser tab icon use a simpler drawing for small sizes.
+engraving. The page header and browser tab use a simpler drawing made for small sizes.
 
 | Use | Color |
 | --- | ----- |
