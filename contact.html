@@ -26,9 +26,8 @@ noindex: true
       <div>
         <label for="country-code">Country code</label>
         <select id="country-code" name="country_code" autocomplete="tel-country-code">
-          <option value="">Select</option>
           {%- for c in site.data.calling_codes %}
-          <option value="+{{ c.code }}">{{ c.name }} (+{{ c.code }})</option>
+          <option value="+{{ c.code }}"{% if c.iso == "US" %} selected{% endif %}>{{ c.name }} (+{{ c.code }})</option>
           {%- endfor %}
         </select>
       </div>

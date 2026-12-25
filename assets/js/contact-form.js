@@ -15,7 +15,6 @@
     }
     const digits = value.replace(/\D/g, "");
     const international = value.startsWith("+");
-    if (!international && !country.value) return "Select a country code for the phone number.";
     // International numbers have at most 15 digits, including the country code.
     const total = digits.length + (international ? 0 : country.value.length - 1);
     if (digits.length < 4 || total > 15) return "Check the length of the phone number.";
