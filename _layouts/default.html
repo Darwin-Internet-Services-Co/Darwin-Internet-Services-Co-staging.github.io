@@ -15,9 +15,13 @@
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.description | escape }}">
   <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
-  <meta name="theme-color" content="#0b5563">
+  <meta name="theme-color" content="#0b0c10">
+  <meta property="og:image" content="{{ '/assets/img/share.jpg' | absolute_url }}">
+  <meta property="og:image:alt" content="{{ site.title | escape }}">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
-  <link rel="preload" href="{{ '/assets/fonts/ibm-plex-sans-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/inter-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
@@ -29,7 +33,7 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="{{ '/' | relative_url }}">
-        <img src="{{ '/assets/img/favicon.svg' | relative_url }}" alt="" width="28" height="28">
+        <img src="{{ '/assets/img/logo-glass-small.webp' | relative_url }}" alt="" width="32" height="32">
         {{ site.title }}
       </a>
       <nav aria-label="Main">
